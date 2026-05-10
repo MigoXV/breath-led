@@ -1,0 +1,29 @@
+{
+    "version": 4,
+    "configurations": [
+        {
+            "name": "MSPM0 GCC",
+            "includePath": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/gcc/build/debug/syscfg",
+                "${workspaceFolder}/gcc/build/syscfg",
+                "${workspaceFolder}/tools/mspm0-sdk/source",
+                "${workspaceFolder}/tools/mspm0-sdk/source/third_party/CMSIS/Core/Include"
+            ],
+            "defines": [
+                "__MSPM0G3507__",
+                "__USE_SYSCONFIG__",
+                "CONFIG_MSPM0G350X",
+                "CONFIG_MSPM0G3507"
+            ],
+            "compilerPath": "${workspaceFolder}/tools/arm/bin/arm-none-eabi-gcc",
+            "compilerArgs": [
+                "-mcpu=cortex-m0plus",
+                "-mthumb",
+                "-mfloat-abi=soft"
+            ],
+            "cStandard": "c99",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ]
+}

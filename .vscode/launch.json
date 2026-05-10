@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug MSPM0G3507 (pyOCD + GDB)",
+            "type": "cppdbg",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "program": "${workspaceFolder}/gcc/build/debug/breath_led.out",
+            "targetArchitecture": "arm",
+            "MIMode": "gdb",
+            "miDebuggerPath": "${workspaceFolder}/tools/arm/bin/arm-none-eabi-gdb",
+            "miDebuggerServerAddress": "localhost:3333",
+            "preLaunchTask": "Build Debug and Start pyOCD",
+            "postRemoteConnectCommands": [
+                {
+                    "text": "load"
+                },
+                {
+                    "text": "monitor reset halt"
+                },
+                {
+                    "text": "break main"
+                }
+            ],
+            "launchCompleteCommand": "exec-continue"
+        }
+    ]
+}

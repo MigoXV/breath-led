@@ -1,0 +1,11 @@
+gcc/Event.dot
+gcc/*.obj
+gcc/*.out
+gcc/*.map
+gcc/*.bin
+gcc/*.hex
+gcc/device.lds.genlibs
+gcc/device.opt
+gcc/ti_msp_dl_config.c
+gcc/ti_msp_dl_config.h
+out/
